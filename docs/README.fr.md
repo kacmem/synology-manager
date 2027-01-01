@@ -7,6 +7,8 @@
 **1.0.0-rc2 — préversion destinée aux essais.** Licence : **GPL-3.0-only**.
 Projet communautaire indépendant, non affilié à Synology Inc. et non approuvé par cette société.
 
+![](/docs/img/fr.png)
+
 ## À quoi sert l’application ?
 
 Un gestionnaire de fichiers peut ouvrir un dossier réseau avec une adresse `smb://`.
