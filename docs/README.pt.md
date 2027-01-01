@@ -7,6 +7,8 @@
 **1.0.0-rc2 — pré-lançamento para testes.** Licença: **GPL-3.0-only**.
 Projeto comunitário independente, sem afiliação nem aprovação da Synology Inc.
 
+![](/docs/img/pt.png)
+
 ## Para que serve?
 
 Um gestor de ficheiros pode abrir uma pasta de rede através de `smb://`. No entanto,
