@@ -7,6 +7,8 @@
 **1.0.0-rc2 — versión preliminar para pruebas.** Licencia: **GPL-3.0-only**.
 Proyecto comunitario independiente, sin afiliación ni respaldo de Synology Inc.
 
+![](/docs/img/es.png)
+
 ## ¿Para qué sirve?
 
 Un gestor de archivos puede abrir una carpeta de red mediante una dirección `smb://`.
