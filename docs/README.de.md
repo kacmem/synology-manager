@@ -7,6 +7,8 @@
 **1.0.0-rc2 — Vorabversion zum Testen.** Lizenz: **GPL-3.0-only**.
 Unabhängiges Community-Projekt, weder mit Synology Inc. verbunden noch von ihr unterstützt.
 
+![](/docs/img/de.png)
+
 ## Wozu dient die Anwendung?
 
 Dateimanager können Netzwerkordner über `smb://` öffnen. Manche Videoeditoren,
