@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Synology Manager
+Comment=Manage network storage
+Comment[ru]=Управление сетевыми накопителями
+Comment[de]=Netzwerkspeicher verwalten
+Comment[fr]=Gérer le stockage réseau
+Comment[es]=Gestionar almacenamiento de red
+Comment[pt]=Gerir armazenamento de rede
+Comment[zh_CN]=管理网络存储
+Exec=/usr/bin/synology-manager
+TryExec=/usr/bin/synology-manager
+Icon=network-server
+Terminal=false
+Categories=System;
+StartupNotify=false

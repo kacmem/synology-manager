@@ -1,0 +1,9 @@
+polkit.addRule(function(action, subject) {
+    if (action.id === "local.synology-manager.package" &&
+        action.lookup("program") === "/usr/libexec/synology-manager-helper" &&
+        action.lookup("user") === "root" &&
+        subject.local === true && subject.active === true &&
+        subject.isInGroup("synology-manager")) {
+        return polkit.Result.YES;
+    }
+});

@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    if ! getent group synology-manager >/dev/null; then
+        addgroup --system synology-manager
+    fi
+fi
+# User settings, mounts and group memberships are never modified here.
+exit 0

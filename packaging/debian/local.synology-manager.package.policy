@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <action id="local.synology-manager.package">
+    <description>Synology Manager</description>
+    <message>Manage NAS mounts</message>
+    <message xml:lang="ru">Управление подключениями NAS</message>
+    <message xml:lang="de">NAS-Einbindungen verwalten</message>
+    <message xml:lang="fr">Gérer les montages NAS</message>
+    <message xml:lang="es">Gestionar montajes NAS</message>
+    <message xml:lang="pt">Gerir montagens NAS</message>
+    <message xml:lang="zh_CN">管理 NAS 挂载</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>no</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/synology-manager-helper</annotate>
+  </action>
+</policyconfig>
