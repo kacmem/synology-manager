@@ -7,6 +7,8 @@ English · [Русский](docs/README.ru.md) · [Deutsch](docs/README.de.md) �
 **Version:** 1.0.0-rc2 — pre-release for testing. **License:** GPL-3.0-only.
 Independent community project; not affiliated with or endorsed by Synology Inc.
 
+!(./docs/img/en.png)
+
 ## What problem does it solve?
 
 A file manager can open a NAS using an `smb://` address. However, some video editors,
